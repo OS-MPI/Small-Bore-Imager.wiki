@@ -4,7 +4,7 @@
 
 ### [Imaging Scheme and Electrical Design](Small_Bore_Imager_Electrical)
 
-The imager employs the FFL-based MPI imaging scheme as FFL-MPI has higher sensitivity when compared to FFP MPI due to receiving signal from a greater region at any given instant (CITE). We transmit through a solenoidal drive coil through a tuned low pass filter. We receive through a solenoidal pair gradiometer coil. Currently the signal is passed through a filter which notches out Tx feedthrough and resonates at the third harmonic. 
+The imager employs the FFL-based MPI imaging scheme as FFL-MPI has higher sensitivity when compared to FFP MPI due to receiving signal from a greater region at any given instant (1). We transmit through a solenoidal drive coil through a tuned low pass filter. We receive through a solenoidal pair gradiometer coil. Currently the signal is passed through a filter which notches out Tx feedthrough and resonates at the third harmonic. 
 
 ### [Mechanical Design](Small_Bore_Imager_Mechanical)
 Due to using permanent magnets to generate the FFL, we must use a physically rotating gantry to enable taking projections around the bore. Further, as we are largely interested in looking at functional activity with temporal changes every ~5 seconds, we chose to have this gantry be continuously rotating as opposed to stopping and reversing after each image. Facilitating rotation, there is an electrical slip ring to transmit electrical power to the shift coils and a water rotary union (RU) to transmit coolant to the shift coils. The other main mechanical consideration is the sample bed. The bed is controlled via a gear-reduced stepper motor coupled to the bed via a timing belt. 
@@ -44,3 +44,6 @@ The stationary frame is constructed from extruded aluminum framing and besides s
 
 ### Internal Coils and Moving Bed
 The internal coils consist of the Tx/Drive coil and the Rx coils/gradiometer which are epoxied together. The coil assembly is then set so the gradiometer coil nearest to the forward end of the coil (where the rodent/sample would enter) is located at isocenter. They are held in place by a series of wedges that engage via threaded rods. The other key component within the copper tube is the bed/rail assembly. The rails enable consistent, stable travel down the bore. The travel is driven by a stepper motor which is coupled to the bed through a timing belt. The “bed” can either be a platform designed for an anesthetized rat, or SPION filled phantoms. 
+
+### Citations
+     (1) Weizenecker et al. Magnetic particle imaging using a field free line, 2008 [Link](https://iopscience.iop.org/article/10.1088/0022-3727/41/10/105009/meta)
