@@ -14,10 +14,10 @@ With that said we have designed the following drive coil:
 
 **Layer 1**
 
-<img src="Figures_For_Wiki/Electrical/Tx_Layer1.png">
+<img src="Figures_For_Wiki/Electrical/Tx_Layer1">
 
 **Layer 2**
-<img src="Figures_For_Wiki/Electrical/Tx_Layer2.png">
+<img src="Figures_For_Wiki/Electrical/Tx_Layer2">
 
 ## Receive (Rx) Coil
 
