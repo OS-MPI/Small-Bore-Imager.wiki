@@ -1,6 +1,6 @@
 The combination of a transmit (also referred to as "drive" and "Tx") and receive ("Rx") coils form the basis of signal production and acquisition in MPI. Drive coils excite the SPIONs within the FOV with high amplitude AC magnetic fields (~12mT at 25kHz) and the receive coil acquires the signal while attenuating signal being generated from the drive coils.
 
-<img src="Figures_For_Wiki/Electrical/3100_TxRx Assembly_V1cutaway.JPG">
+<img src="Figures_For_Wiki/Electrical/3100_TxRx Assembly_V1cutaway.jpg">
 
 # Design overview
 For the following coils, we have an overall free bore diameter of 50mm. This is to ensure a rat head can fit into our scanner.
