@@ -21,6 +21,9 @@ The stationary frame is constructed from extruded aluminum framing and besides s
 <img src="Figures_For_Wiki/Mechanical/3000_Inside Bore and Rails_V1.png">
 The internal coils consist of the Tx/Drive coil and the Rx coils/gradiometer which are epoxied together. The coil assembly is then set so the gradiometer coil nearest to the forward end of the coil (where the rodent/sample would enter) is located at isocenter. They are held in place by a series of wedges that engage via threaded rods. The other key component within the copper tube is the bed/rail assembly. The rails enable consistent, stable travel down the bore. The travel is driven by a stepper motor which is coupled to the bed through a timing belt. The “bed” can either be a platform designed for an anesthetized rat, or SPION filled phantoms. 
 
+----
+
+### Animation of rotation
 
 <img src="Figures_For_Wiki/2-0000_Small-Bore-Imager_V1GIF.gif">
 
