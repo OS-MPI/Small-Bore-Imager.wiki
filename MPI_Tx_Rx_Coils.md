@@ -13,6 +13,7 @@ The most significant influence on the heating optimization question is wire diam
 With that said we have designed the following drive coil:
 
 **Layer 1**
+
 <img src="Figures_For_Wiki/Electrical/Tx_Layer1.png">
 
 **Layer 2**
