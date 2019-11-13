@@ -15,6 +15,8 @@ With that said we have designed the following drive coil:
 **Layer 1**
 
 <img src="Figures_For_Wiki/Electrical/Tx_Layer1">
+<img src="Figures_For_Wiki/Electrical/Tx_Layer1.PNG">
+![](Figures_For_Wiki/Electrical/Tx_Layer1.PNG)
 
 **Layer 2**
 <img src="Figures_For_Wiki/Electrical/Tx_Layer2">
