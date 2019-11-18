@@ -30,8 +30,8 @@ The Rx coil in some ways has more subtle design decisions involved. Below is our
 
 
 #### Citations
-(1) Graeser et al. Human-sized magnetic particle imaging for brain application, 2019
+     (1) Graeser et al. Human-sized magnetic particle imaging for brain application, 2019
 
-(2) Croft et al. Low drive field amplitude for improved image resolution in magnetic particle imaging, 2015
+     (2) Croft et al. Low drive field amplitude for improved image resolution in magnetic particle imaging, 2015
 
-(3) Malhotra et al. Tracking the Growth of Superparamagnetic Nanoparticles with an In-Situ Magnetic Particle Spectrometer (INSPECT)
+     (3) Malhotra et al. Tracking the Growth of Superparamagnetic Nanoparticles with an In-Situ Magnetic Particle Spectrometer (INSPECT)
