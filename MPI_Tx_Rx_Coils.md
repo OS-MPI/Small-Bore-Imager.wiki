@@ -27,7 +27,7 @@ With that said we have designed the following drive coil:
 
 The Rx coil in some ways has more subtle design decisions involved. Below is our design but keep in mind there are certainly options to explore. For one, wire diameter is a pretty major question for different (yet similar) reasons. There is the tradeoff of turns versus resistance again but this time the resistance plays a role because eventually, thermal noise can limit the sensitivity. One option we have discussed (and are testing on the MPS platform) is designing the coil so the coil thermal noise is equal to the pre-amp noise. 
 
-<img src="Figures_For_Wiki/Electrical/Rx-Coil.PNG">
+<img src="Figures_For_Wiki/Electrical/Rx Coil.PNG">
 
 
 
