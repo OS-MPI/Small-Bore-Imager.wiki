@@ -48,7 +48,7 @@ To construct the magnets we took different approaches for the old "Diamond-shape
 
 ## Diamond Coils
 
-<img src="Figures_For_Wiki/Electrical/DiamondSelectionCoils_Top.jpg">
+<img src="Figures_For_Wiki/Electrical/DiamondSelectionCoils_Top.png">
 
 As we have mentioned a few times, the coils currently on our system are shaped somewhat like diamonds. This shape comes from balancing the goal of having a Helmholz pair arrangement of coils but simultaneously needing to have the coils extend past the ends of the permanent magnets. The shape satisfied those criteria quite well and the field efficiency is good, but the most significant flaw in the design came from over-estimating the effective thermal conductivity of the coils due to the difficulty in winding it in an ideal pattern. The other oversights which we have since learned from are ensuring there are dielectric breaks within *all* metallic loops if possible. Copper is great for its thermal conductivity, but the eddy current loops caused by the electrical conductivity serve only to diminish the efficiency of the magnet.
 
