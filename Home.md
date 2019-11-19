@@ -3,7 +3,7 @@
 ![ ](Figures_For_Wiki/Mechanical/2-0000_Small_Bore_Imager_V1.png)
 
 
-* **Figure 1** A digital rendering of the small-bore imager done in Inventor *
+***Figure 1** A digital rendering of the small-bore imager done in Inventor*
 
 
 ### [Imaging Scheme and Electrical Design](Small_Bore_Imager_Electrical)
