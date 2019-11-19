@@ -24,9 +24,9 @@ With that said we have designed the following drive coil:
 
 ### Tx Filter
 The purpose of the filter is to minimize the impedance of the drive frequency and simultaneously maximize the harmonic attenuation. Therefore, we currently use a tuned low-pass filter which has a resonance at 25kHz and 84dB attenuation by the third harmonic at 75kHz. The filter is enclosed within a shielding box constructed out of aluminum. The shielding is mainly to keep the high-power 25kHz signal from radiating into the nearby receive chain elements. The thickness of this box is 12AWG (~2.0mm) and with the skin depth at 25kHz in aluminum being ~0.5mm, this results in over 95% attenuation of fields from radiating through the box due to the eddy current shielding effect.
-<img src="Figures_For_Wiki/Electrical/Tx_Filter_SPICE.PNG">
+<img src="Figures_For_Wiki/Electrical/Tx_Filter_SPICE.png">
 
-<img src="Figures_For_Wiki/Electrical/Tx_Filter_SPICE_Detail.PNG">
+<img src="Figures_For_Wiki/Electrical/Tx_Filter_SPICE_Detail.png">
 
 
 ## Receive (Rx) Coil
