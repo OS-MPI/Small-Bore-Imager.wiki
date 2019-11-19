@@ -3,7 +3,6 @@
 
 
 [**Small-bore Imager**](https://github.com/OS-MPI/Small-Bore-Imager/wiki)
-* [Electrical Design](https://github.com/OS-MPI/Small-Bore-Imager/wiki/Small_Bore_Imager_Electrical)
     * [Shift Coils](https://github.com/OS-MPI/Small-Bore-Imager/wiki/MPI_Shift_Coils)
     * [Transmit/Receive Coils](https://github.com/OS-MPI/Small-Bore-Imager/wiki/MPI_Tx_Rx_Coils)
 * [Mechanical Design](https://github.com/OS-MPI/Small-Bore-Imager/wiki/Small_Bore_Imager_Mechanical)
