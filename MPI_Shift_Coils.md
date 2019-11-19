@@ -18,7 +18,7 @@ To maximize manufacturability as well as design flexibility we choose a design t
 ### Electrical Design
 Each coil consists of 12 layers of 20 turns each for a total of 240 turns and for these coils we are using 10 AWG solid core copper magnet wire. The layers are assembled in three sets of four layers as seen in the cross-section image below. We also explored the idea of having a single layer of thinner wire in direct contact with the heat sink to increase the efficiency of the system. Although it increased the efficiency (mT/Amp), it creates a significant hot spot in the coils as power density is proportional to Diameter^4 with constant current (derived below) and therefore didn't go with this idea to err on the side of caution. You can see simulations of both designs in the 'Thermal Simulation' section. 
 
-<img src="Figures_For_Wiki/Electrical/1120_Shift Coil Assembly_V1.JPG">
+<img src="Figures_For_Wiki/Electrical/1120_Shift Coil Assembly_V1.jpg">
 
 ### Thermal Design
 
@@ -47,7 +47,9 @@ To construct the magnets we took different approaches for the old "Diamond-shape
 
 
 ## Diamond Coils
-<img src="Figures_For_Wiki/Electrical/DiamondSelectionCoils_Top.PNG">
+
+<img src="Figures_For_Wiki/Electrical/DiamondSelectionCoils_Top.jpg">
+
 As we have mentioned a few times, the coils currently on our system are shaped somewhat like diamonds. This shape comes from balancing the goal of having a Helmholz pair arrangement of coils but simultaneously needing to have the coils extend past the ends of the permanent magnets. The shape satisfied those criteria quite well and the field efficiency is good, but the most significant flaw in the design came from over-estimating the effective thermal conductivity of the coils due to the difficulty in winding it in an ideal pattern. The other oversights which we have since learned from are ensuring there are dielectric breaks within *all* metallic loops if possible. Copper is great for its thermal conductivity, but the eddy current loops caused by the electrical conductivity serve only to diminish the efficiency of the magnet.
 
 
