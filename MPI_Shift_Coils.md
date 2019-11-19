@@ -18,7 +18,7 @@ To maximize manufacturability as well as design flexibility we choose a design t
 ### Electrical Design
 Each coil consists of 12 layers of 20 turns each for a total of 240 turns and for these coils we are using 10 AWG solid core copper magnet wire. The layers are assembled in three sets of four layers as seen in the cross-section image below. We also explored the idea of having a single layer of thinner wire in direct contact with the heat sink to increase the efficiency of the system. Although it increased the efficiency (mT/Amp), it creates a significant hot spot in the coils as power density is proportional to Diameter^4 with constant current (derived below) and therefore didn't go with this idea to err on the side of caution. You can see simulations of both designs in the 'Thermal Simulation' section. 
 
-<img src="Figures_For_Wiki/Electrical/1120_Shift-Coil-Assembly_V1.PNG">
+<img src="Figures_For_Wiki/Electrical/1120_Shift-Coil-Assembly_V1.JPG">
 
 ### Thermal Design
 
