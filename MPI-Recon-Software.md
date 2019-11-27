@@ -34,7 +34,7 @@ _____
 * _**transmit_receive.vi:**_ Sub-VI taking care of the DAQ
 
 * _**waveform_generation:**_ 
-     * _**cut_first_points.vi:**_ Remove first n points from a waveform such that waveform is delayed or „advanced“ by dt given as input parameter
+     * _**cut_first_points.vi:**_ Remove first n points from a waveform such that waveform is delayed or "advanced" by dt given as input parameter
      * _**delete_waveform_points.vi:**_ Remove [length] pts from waveform at specified position
      * _**ensure_last_waveform_point_0.vi:**_ Hardcode last waveform point to 0
      * _**gen_digital_blank.vi:**_ Motor waveform
