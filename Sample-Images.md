@@ -6,4 +6,4 @@ Below is a selection of representative images taken with the presented system.
 
 <img src="Figures_For_Wiki/Sample_Images/MPI_0.0278mgPerml_20Sec.PNG">
 
- ***Figure 1:** An 'M', 'P', and 'I' phantom set imaged serially each filled with 0.0278mg/ml of Vivotrax. The acquisition time of each letter phantom was 20 seconds (four 5 second images averaged together).*
+ ***Figure 2:** An 'M', 'P', and 'I' phantom set imaged serially each filled with 0.0278mg/ml of Vivotrax. The acquisition time of each letter phantom was 20 seconds (four 5 second images averaged together).*
