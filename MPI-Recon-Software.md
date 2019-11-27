@@ -1,4 +1,7 @@
-A thorough description of the software is underway, but due to the complexity of the code it will take some time longer to properly describe. In the mean time, the LabVIEW files are uploaded and you can contact the authors directly if you have questions. 
+_**A thorough description of the software is underway, but due to the complexity of the code it will take some time longer to properly describe. In the mean time, the LabVIEW files are uploaded and you can contact the authors directly if you have questions.**_ 
+_____
+_____
+
 
 * _**Bed_control.vi:**_ MainVI for moving bed, keeping track of bed position etc.
 * _**MPI2_continious_implementation.vi:**_ Main GUI, all modes of operation are based in this VI
