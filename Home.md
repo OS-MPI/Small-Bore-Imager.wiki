@@ -8,7 +8,7 @@
 
 ### Imaging Scheme and Electrical Design
 
-The imager employs the FFL-based MPI imaging scheme as FFL-MPI has higher sensitivity when compared to FFP MPI due to receiving signal from a greater region at any given instant (1). We transmit through a solenoidal drive coil through a tuned low pass filter. We receive through a solenoidal pair gradiometer coil. Currently, the signal is passed through a filter that notches out Tx feedthrough and resonates at the third harmonic. 
+The imager employs the FFL-based MPI imaging scheme as FFL-MPI has higher sensitivity when compared to FFP MPI due to receiving the signal from a greater region at any given instant (1). We transmit through a solenoidal drive coil through a tuned low pass filter. We receive through a solenoidal pair gradiometer coil. Currently, the signal is passed through a filter that notches out the Tx feedthrough and resonates at the third harmonic. 
 
 ### [Mechanical Design](Small_Bore_Imager_Mechanical)
 Due to using permanent magnets to generate the FFL, we must use a physically rotating gantry to enable taking projections around the bore. Further, as we are largely interested in looking at functional activity with temporal changes every ~5 seconds, we chose to have this gantry be continuously rotating as opposed to stopping and reversing after each image. Facilitating rotation, there is an electrical slip ring to transmit electrical power to the shift coils and a water rotary union (RU) to transmit coolant to the shift coils. The other main mechanical consideration is the sample bed. The bed is controlled via a gear-reduced stepper motor coupled to the bed via a timing belt. 
@@ -24,11 +24,13 @@ Due to using permanent magnets to generate the FFL, we must use a physically rot
 # System Breakdown and Descriptions    
 ## Imaging Scheme & Electrical Design
 #### FFL Gradient Magnets
-We employ an array of four N48 NdFeB permanent magnets to form each one of the two opposing FFL magnets. The dimension of each array is 2” x 2” x 16” consisting of four 2” x 2” x 4” blocks that have been glued together and are contained within an ABS enclosure. The magnets are located ~5" apart (when measured between their inner faces), this separation distance inherently determines the gradient strength, shift coil requirements, bore diameter, etc. and due to the wide-reaching influence of this design parameter, it has its own page [here](MPI-Magnet-Spacing).
+We employ an array of four N48 NdFeB permanent magnets to form each one of the two opposing FFL magnets. The dimension of each array is 2” x 2” x 16” consisting of four 2” x 2” x 4” blocks that have been glued together and are contained within an ABS enclosure. The magnets are located ~5" apart (when measured between their inner faces), this separation distance inherently determines the gradient strength, shift coil requirements, bore diameter, etc.
 
 #### [FFL Shift Coils](MPI_Shift_Coils)
 **Note: the coils described are currently being constructed. The data previously collected is with a different shift coil geometry described in the shift coil's main page** We have chosen to use “racetrack” shaped shift coils assembled in four-layer sub-assemblies separated by heat sinks. Each layer is composed of 20 turns of 10-gauge solid magnet wire. The geometry was determined by the requirement to make the coils go around the FFL gradient magnet, and designing for a non-square cross-section because flatter geometries enable more efficient heat removal due to greater surface area. Current in the coils was determined by knowing the FFL must be shifted the entire FOV (up to 15 mm each way). With a gradient of 2.83T/m and a field efficiency of ~1mT/A, to shift 15mm you need 42.5 Amps (peak).
+
 ### [Drive Coil](MPI_Tx_Rx_Coils)
+
 The drive coil is a two-layer, passively cooled, solenoid coil constructed of 16AWG Litz wire. The drive coil is wholly encased in epoxy to stabilize the wires during operation. We designed the drive coil to reach ~12mT within the core. 
 
 #### Filter
@@ -44,12 +46,20 @@ We use commercial pre-amplifiers coupled together for low-noise signal amplifica
 
 ### Rotating Gantry 
 
+Part No. [1000 in CAD](https://github.com/OS-MPI/Small-Bore-Imager/tree/master/Inventor%20Files/1xxx_Rotating%20Gantry)
+
 The “rotating gantry” encompasses all of the rotating components of the system as well as the slip ring/rotary union. For the most part, the system is constructed of fiberglass sheets (FR4) with 3D printed elements to help support it and a large timing belt pulley which serves as the method for turning it. The structure supports the FFL magnets, the shift coils, and the water cooling with the primary mechanical loading being due to the weight forces, magnetic repulsion, and the torque required to overcome the friction inherent in the rotary union, where the rotary union’s torque, being dynamic friction, requires substantial energy from the motor to overcome. Regarding material selection throughout, polymer-based materials are preferred because conductive components will generate large eddy currents from the shift coils, and although these eddy currents don’t make the system dysfunctional, it will cause an increased phase-shift in the shift field (with respect to applied voltage) and diminish the efficiency. To overcome this, when we used metallic components such as in heat sinks, we added a dielectric break if possible. 
 
-### Stationary Frame
+### The Stationary Frame
+
+Part No. [2000 in CAD](https://github.com/OS-MPI/Small-Bore-Imager/tree/master/Inventor%20Files/2xxx_Stationary%20Structure)
+
 The stationary frame is constructed from extruded aluminum framing and besides supporting the gantry and the stationary tube should play a role in vibration management. 
 
 ### Internal Coils and Moving Bed
+
+Part No. [3000 in CAD](https://github.com/OS-MPI/Small-Bore-Imager/tree/master/Inventor%20Files/3xxx_Inside%20Bore%20and%20Rails)
+
 The internal coils consist of the Tx/Drive coil and the Rx coils/gradiometer which are epoxied together. The coil assembly is then set so the gradiometer coil nearest to the forward end of the coil (where the rodent/sample would enter) is located at isocenter. They are held in place by a series of wedges that engage via threaded rods. The other key component within the copper tube is the bed/rail assembly. The rails enable consistent, stable travel down the bore. The travel is driven by a stepper motor which is coupled to the bed through a timing belt. The “bed” can either be a platform designed for an anesthetized rat, or SPION filled phantoms. 
 
 ### Citations
