@@ -1,4 +1,4 @@
-_**A thorough description of the software is underway, but due to the complexity of the code it will take some time longer to properly describe. In the mean time, the LabVIEW files are uploaded and you can contact the authors directly if you have questions.**_ 
+_**A thorough description of the software is underway, but due to the complexity of the code, it will take some time longer to properly describe. In the meantime, the [LabVIEW files are uploaded](https://github.com/OS-MPI/Small-Bore-Imager/tree/master/Software) and you can contact the authors directly if you have questions.**_ 
 _____
 _____
 
