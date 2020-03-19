@@ -1,5 +1,4 @@
-[**OS-MPI Home**](https://github.com/OS-MPI/OS-MPI-Main/wiki)
-* [Navigation help](https://github.com/OS-MPI/OS-MPI-Main/wiki/Navigation)
+## [**OS-MPI Home**](https://os-mpi.github.io/)
 
 
 [**Small-bore Imager**](https://github.com/OS-MPI/Small-Bore-Imager/wiki)
@@ -11,18 +10,3 @@
     * [Part Numbering](https://github.com/OS-MPI/Small-Bore-Imager/wiki/Part-Numbering)
 * [MPI Recon Software](https://github.com/OS-MPI/Small-Bore-Imager/wiki/MPI-Recon-Software)
 * [Sample Images](https://github.com/OS-MPI/Small-Bore-Imager/wiki/Sample-Images)
-
-
-[**Magnetic Particle Spectroscopy**](https://github.com/OS-MPI/MPS/wiki)
-* [System Design](https://github.com/OS-MPI/MPS/wiki/MPS-Design)
-* [Modes of Operation](https://github.com/OS-MPI/MPS/wiki/Modes-of-operation)
-     * [Spectroscopy](https://github.com/OS-MPI/MPS/wiki/MPS-Spectroscopy)
-     * [Magnetometry](https://github.com/OS-MPI/MPS/wiki/MPS-Magnetometry)
-     * [Relaxometry](https://github.com/OS-MPI/MPS/wiki/MPS-Relaxometry)
-
-
-[**Magnet Winding Jig**](https://github.com/OS-MPI/Winding-Jig/wiki)
-
-[Contributors and Contact](https://github.com/OS-MPI/OS-MPI-Main/wiki/Contributors)
-
-[Funding](https://github.com/OS-MPI/OS-MPI-Main/wiki/Funding)
