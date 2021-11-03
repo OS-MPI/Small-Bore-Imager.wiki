@@ -46,7 +46,7 @@ We utilize a design which notches the fundamental and passes all frequencies up 
 A reference for a successful filter design is [here-- presented at IWMPI](https://www.journal.iwmpi.org/index.php/iwmpi/article/view/291)
 
 ### Low Noise Amplifier
-We have developed a low-noise amplifier ("Pre-amp") in house to be used with our imager. The preamp is loosely based on the design published in (4), in that it takes multiple op-amps in parallel and sums the signal. 
+We have developed a low-noise amplifier ("Pre-amp") in house to be used with our imager. The preamp is loosely based on the design published in (4), in that it takes multiple op-amps in parallel and sums the signal. See [Repo for preamp](https://github.com/OS-MPI/MPI_Preamp)
 
 #### Citations
      (1) Graeser et al. Human-sized magnetic particle imaging for brain application, 2019
