@@ -1,5 +1,3 @@
-**The majority of this page describes a set of coils which are currently being manufactured, yet the published images were taken with a set of "diamond-shaped" shift coils described at the bottom of this page**
-
 
 # Overview
 The shift coils are a set of electromagnets that function to modulate the location of the FFL. This page covers the design process of these coils as well as the simulations which were used to come to that design. This page also describes some of the manufacturing concerns regarding the coils and associated components. 
@@ -41,16 +39,7 @@ For the thermal simulations, we assumed isolated boundaries on all external face
 
 ## Construction
 
-To construct the magnets we took different approaches for the old "Diamond-shaped" coils and the new "racetrack-shaped" ones. Despite different geometries, they both share a common design feature, which is they have a flat section of the profile. We learned this is can complicate manufacturing it a surprising amount because the wire tends to "bow" out on these flat sections-- there is further discussion on this matter in our page on the magnet winding jig, though. The major difference between them (besides shape, wire geometry, turn count and coolant scheme...) is in their manner of assembly. The diamond coils were made in a single shot and were wound of a single length of wire that was encased in thermally conductive epoxy as we went. The first layers went well but eventually, entropy kicks in and a certain amount of disorder is inevitable especially in those bowed out flat sections. This imperfection results in diminished heat transfer. The other consideration is if for whatever reason there is an issue with a coil we would need to rewind the entire magnet. To overcome this, for the newer "racetrack" coils we wind each layer individually on our in-house made magnet winding jig. The advantages are that there is *far* more control with regards to neatness, if there are errors you can simply disregard a single layer, if you replace the amplifier it is easy to add or take away turns to impedance match, and overall it gives more control to the user.
-
-
-
-
-## Diamond Coils
-
-<img src="Figures_For_Wiki/Electrical/DiamondSelectionCoils_Top.png">
-
-As we have mentioned a few times, the coils currently on our system are shaped somewhat like diamonds. This shape comes from balancing the goal of having a Helmholz pair arrangement of coils but simultaneously needing to have the coils extend past the ends of the permanent magnets. The shape satisfied those criteria quite well and the field efficiency is good, but the most significant flaw in the design came from over-estimating the effective thermal conductivity of the coils due to the difficulty in winding it in an ideal pattern. The other oversights which we have since learned from are ensuring there are dielectric breaks within *all* metallic loops if possible. Copper is great for its thermal conductivity, but the eddy current loops caused by the electrical conductivity serve only to diminish the efficiency of the magnet.
+To construct the magnets we used the winding jig that is also included on the OS-MPI page. Each planar layer was individually wound and then set in place with epoxy and soldered to the adjacent coil.
 
 
 
